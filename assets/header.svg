@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="t d">
+  <title id="t">Lina Paola Solórzano Prieto — Arquitecta</title>
+  <desc id="d">Lámina en papel con retícula, ejes A a D y 1 a 3, un fragmento de planta y un cajetín con el nombre de Lina y Atmósferas.</desc>
+  <defs>
+    <pattern id="fina" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M20 0H0V20" fill="none" stroke="#ece7dd" stroke-width="1"/>
+    </pattern>
+    <pattern id="gruesa" width="100" height="100" patternUnits="userSpaceOnUse">
+      <rect width="100" height="100" fill="url(#fina)"/>
+      <path d="M100 0H0V100" fill="none" stroke="#e1dace" stroke-width="1"/>
+    </pattern>
+    <pattern id="achurado" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <path d="M0 0V6" stroke="#4a4743" stroke-width="0.8"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="340" fill="#fbf9f4"/>
+  <rect x="12" y="12" width="1176" height="316" fill="url(#gruesa)"/>
+  <rect x="12" y="12" width="1176" height="316" fill="none" stroke="#1d1c1a" stroke-width="2"/>
+
+  <!-- ejes -->
+  <g stroke="#b0603f" stroke-width="1" stroke-dasharray="14 4 2 4" fill="none">
+    <path d="M720 40V300M820 40V300M920 40V300M1020 40V300"/>
+    <path d="M690 90H1050M690 170H1050M690 250H1050"/>
+  </g>
+  <g font-family="'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="13" fill="#b0603f" text-anchor="middle">
+    <circle cx="720" cy="32" r="11" fill="#fbf9f4" stroke="#b0603f"/><text x="720" y="37">A</text>
+    <circle cx="820" cy="32" r="11" fill="#fbf9f4" stroke="#b0603f"/><text x="820" y="37">B</text>
+    <circle cx="920" cy="32" r="11" fill="#fbf9f4" stroke="#b0603f"/><text x="920" y="37">C</text>
+    <circle cx="1020" cy="32" r="11" fill="#fbf9f4" stroke="#b0603f"/><text x="1020" y="37">D</text>
+    <circle cx="676" cy="90" r="11" fill="#fbf9f4" stroke="#b0603f"/><text x="676" y="95">1</text>
+    <circle cx="676" cy="170" r="11" fill="#fbf9f4" stroke="#b0603f"/><text x="676" y="175">2</text>
+    <circle cx="676" cy="250" r="11" fill="#fbf9f4" stroke="#b0603f"/><text x="676" y="255">3</text>
+  </g>
+
+  <!-- fragmento de planta: muros en corte, vano, proyección de bóveda -->
+  <g fill="url(#achurado)" stroke="#1d1c1a" stroke-width="1.6">
+    <path d="M714 84H926V96H826V164H814V96H726V244H814V200H826V256H714Z"/>
+    <path d="M914 96H926V176H914Z"/>
+  </g>
+  <g fill="none" stroke="#4a4743" stroke-width="0.9">
+    <path d="M826 200A44 44 0 0 1 870 244" stroke-dasharray="3 3"/>
+    <path d="M826 244H870"/>
+  </g>
+  <g fill="none" stroke="#8a857e" stroke-width="0.9" stroke-dasharray="6 4">
+    <path d="M820 90L1020 250M1020 90L820 250M920 90V250"/>
+    <rect x="820" y="90" width="200" height="160"/>
+  </g>
+  <g fill="#1d1c1a" stroke="none">
+    <rect x="814" y="84" width="12" height="12"/><rect x="914" y="84" width="12" height="12"/>
+    <rect x="1014" y="84" width="12" height="12"/><rect x="1014" y="244" width="12" height="12"/>
+    <rect x="914" y="244" width="12" height="12"/><rect x="1014" y="164" width="12" height="12"/>
+  </g>
+  <text x="760" y="176" font-family="'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="10" fill="#4a4743" letter-spacing="1">ESTUDIO</text>
+  <text x="900" y="215" font-family="'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="10" fill="#8a857e" letter-spacing="1">N+0.76</text>
+
+  <!-- nombre -->
+  <text x="56" y="118" font-family="Newsreader, Georgia, 'Times New Roman', serif" font-size="54" fill="#1d1c1a">Lina Paola</text>
+  <text x="56" y="176" font-family="Newsreader, Georgia, 'Times New Roman', serif" font-size="54" fill="#1d1c1a">Solórzano Prieto</text>
+  <path d="M58 200H300" stroke="#b0603f" stroke-width="3"/>
+  <text x="56" y="232" font-family="Newsreader, Georgia, 'Times New Roman', serif" font-size="24" font-style="italic" fill="#4a4743">Arquitecta · de dibujar a declarar</text>
+
+  <!-- cajetín -->
+  <g font-family="'IBM Plex Mono', ui-monospace, Menlo, monospace">
+    <rect x="56" y="262" width="560" height="50" fill="#fbf9f4" stroke="#1d1c1a" stroke-width="1.4"/>
+    <path d="M236 262V312M436 262V312M536 262V312" stroke="#1d1c1a" stroke-width="1"/>
+    <g font-size="9" fill="#8a857e" letter-spacing="1">
+      <text x="66" y="277">PROYECTO</text><text x="246" y="277">LAB</text><text x="446" y="277">ESCALA</text><text x="546" y="277">LÁMINA</text>
+    </g>
+    <g font-size="14" fill="#1d1c1a">
+      <text x="66" y="301">atmosferas.xyz</text><text x="246" y="301">arq. declarativa</text><text x="446" y="301">1:1</text><text x="546" y="301">01/01</text>
+    </g>
+  </g>
+</svg>
